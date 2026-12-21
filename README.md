@@ -3,7 +3,6 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=00FFFF&width=600&lines=Hey+there!;I'm+Rye!;Otherwise+known+as+CodeAvali;2nd+Year+BSc+CS+Student+at+KCL)
 
 -----
-Stickers:
 
 ![Python](https://img.shields.io/badge/Python-080D12?style=for-the-badge&logo=python&logoColor=00FFFF)
 ![Scala](https://img.shields.io/badge/Scala-080D12?style=for-the-badge&logo=scala&logoColor=00FFFF)
@@ -14,8 +13,10 @@ Stickers:
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-080D12?style=for-the-badge&logo=latex&logoColor=00FFFF)
 
-
-~~I know what I am doing~~ (sometimes)
+<p align="center">
+  <img src="./assets/wavy.svg" width="500"
+       alt="I know what I am doing (sometimes)" />
+</p>
 
 ----
 
