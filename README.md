@@ -29,6 +29,6 @@
 -----
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeAvali&layout=compact&bg_color=080D12&title_color=00FFFF&text_color=FFFFFF&border_color=00FFFF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CodeAvali&show_icons=true&bg_color=080D12&title_color=00FFFF&text_color=FFFFFF&icon_color=00FFFF&border_color=00FFFF" />
+  <img height="165" src="./assets/languages.svg" alt="Most Used Languages" />
+  <img height="165" src="./assets/stats.svg" alt="GitHub Statistics" />
 </p>
