@@ -1,4 +1,6 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FFFF&height=220&section=header&text=CodeAvali&fontSize=65&fontColor=FFFFFF&animation=fadeIn)
+<p align="center">
+  <img src="./avali-banner.svg" width="100%" alt="CodeAvali" />
+</p>
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=00FFFF&width=600&lines=Hey+there!;I'm+Rye!;Otherwise+known+as+CodeAvali;2nd+Year+BSc+CS+Student+at+KCL)
 
