@@ -1,5 +1,4 @@
-## Hi there 👋
-
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=00D9FF&width=600&lines=Hey%2C+I'm+Code!;Computer+Science+Student;Linux+Enthusiast;I+use+Arch+BTW)
 <!--
 **CodeAvali/CodeAvali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
