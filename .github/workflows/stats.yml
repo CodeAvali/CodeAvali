@@ -1,0 +1,66 @@
+name: Update GitHub Statistics
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Generate GitHub statistics
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          path: assets/stats.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: true
+          options: |
+            {
+              "username": "CodeAvali",
+              "show_icons": true,
+              "bg_color": "080D12",
+              "title_color": "00FFFF",
+              "text_color": "FFFFFF",
+              "icon_color": "00FFFF",
+              "border_color": "00FFFF"
+            }
+
+      - name: Generate language statistics
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          path: assets/languages.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: true
+          options: |
+            {
+              "username": "CodeAvali",
+              "layout": "compact",
+              "langs_count": 8,
+              "bg_color": "080D12",
+              "title_color": "00FFFF",
+              "text_color": "FFFFFF",
+              "border_color": "00FFFF"
+            }
+
+      - name: Commit updated statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/stats.svg assets/languages.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GitHub statistics"
+            git push
+          fi
