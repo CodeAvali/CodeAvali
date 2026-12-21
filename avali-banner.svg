@@ -3,9 +3,16 @@
   <style>
     text { font: bold 78px Arial, sans-serif; letter-spacing: -3px; }
     @media (prefers-reduced-motion: no-preference) {
-      #wave { animation: bob 4s ease-in-out infinite; }
+      #stars > * { animation: twinkle 5s ease-in-out infinite; }
+      #stars > :nth-child(even) { animation-delay: -2.4s; }
+      #stars > :nth-child(3n) { animation-duration: 6.7s; }
+      #stars > :nth-child(4n) { animation-delay: -1.2s; }
+      #cyan stop:first-child { animation: ice 10s ease-in-out infinite; }
+      #cyan stop:last-child { animation: aqua 10s ease-in-out infinite; }
     }
-    @keyframes bob { 50% { transform: translateY(-7px); } }
+    @keyframes twinkle { 50% { opacity: .57; } }
+    @keyframes ice { 50% { stop-color: #90f4ff; } }
+    @keyframes aqua { 50% { stop-color: #20e9f4; } }
   </style>
 
   <defs>
@@ -23,9 +30,9 @@
     </linearGradient>
   </defs>
 
-  <path fill="url(#sky)" d="M0 0H1000V181 Q750 216 500 181 T0 181Z"/>
+  <path fill="url(#sky)" d="M0 0V175Q120 147 340 177T710 182Q860 164 1000 184V0Z"/>
   <path fill="url(#aurora)" d="M0 0H1000V83 C630 -60 390 170 0 90Z"/>
-  <g fill="white">
+  <g id="stars" fill="white">
     <circle cx="60" cy="47" r="2"/>
     <circle cx="190" cy="72" r="1"/>
     <circle cx="380" cy="32" r="1.5"/>
@@ -1456,3 +1463,4 @@ JXRFWHRkYXRlOm1vZGlmeQAyMDI2LTEyLTIxVDEzOjEwOjI5KzAwOjAwUkGo+QAAACh0RVh0ZGF0ZTp0
 MjAyNi0xMi0yMVQxMzoxMDo0NyswMDowMJME+/wAAAAASUVORK5CYII="/>
   </defs>
 </svg>
+
