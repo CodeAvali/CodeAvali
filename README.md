@@ -23,9 +23,9 @@ Stickers:
 [![Email](https://img.shields.io/badge/Email-080D12?style=for-the-badge&logo=gmail&logoColor=00FFFF)](mailto:ryleyogrady@gmail.com)
 ![Coffee](https://img.shields.io/badge/Caffeine_Powered-6F4E37?style=for-the-badge&logo=buymeacoffee&logoColor=white)
 
+-----
 
-----
-
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeAvali&layout=compact&bg_color=080D12&title_color=00FFFF&text_color=FFFFFF&border_color=00FFFF)
-
-
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeAvali&layout=compact&bg_color=080D12&title_color=00FFFF&text_color=FFFFFF&border_color=00FFFF" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CodeAvali&show_icons=true&bg_color=080D12&title_color=00FFFF&text_color=FFFFFF&icon_color=00FFFF&border_color=00FFFF" />
+</p>
