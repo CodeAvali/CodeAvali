@@ -5,14 +5,14 @@
     @media (prefers-reduced-motion: no-preference) {
       #stars > * { animation: twinkle 5s ease-in-out infinite; }
       #stars > :nth-child(even) { animation-delay: -2.4s; }
-      #stars > :nth-child(3n) { animation-duration: 6.7s; }
+      #stars > :nth-child(3n) { animation-duration: 3.333333s; }
       #stars > :nth-child(4n) { animation-delay: -1.2s; }
       #cyan stop:first-child { animation: ice 10s ease-in-out infinite; }
       #cyan stop:last-child { animation: aqua 10s ease-in-out infinite; }
     }
-    @keyframes twinkle { 50% { opacity: .57; } }
-    @keyframes ice { 50% { stop-color: #90f4ff; } }
-    @keyframes aqua { 50% { stop-color: #20e9f4; } }
+    @keyframes twinkle { 50% { opacity: .25; } }
+    @keyframes ice { 50% { stop-color: #6feaff; } }
+    @keyframes aqua { 50% { stop-color: #21ffda; } }
   </style>
 
   <defs>
@@ -21,8 +21,8 @@
       <stop offset="1" stop-color="#153456"/>
     </linearGradient>
     <linearGradient id="cyan">
-      <stop stop-color="#bcffff"/>
-      <stop offset="1" stop-color="#18caff"/>
+      <stop stop-color="#cbffff"/>
+      <stop offset="1" stop-color="#19baff"/>
     </linearGradient>
     <linearGradient id="aurora" x2="0" y2="1">
       <stop stop-color="#1cefc1" stop-opacity="0"/>
@@ -1463,4 +1463,3 @@ JXRFWHRkYXRlOm1vZGlmeQAyMDI2LTEyLTIxVDEzOjEwOjI5KzAwOjAwUkGo+QAAACh0RVh0ZGF0ZTp0
 MjAyNi0xMi0yMVQxMzoxMDo0NyswMDowMJME+/wAAAAASUVORK5CYII="/>
   </defs>
 </svg>
-
