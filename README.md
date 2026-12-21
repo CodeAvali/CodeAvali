@@ -14,7 +14,7 @@
 ![LaTeX](https://img.shields.io/badge/LaTeX-080D12?style=for-the-badge&logo=latex&logoColor=00FFFF)
 
 <p align="center">
-  <img src="./assets/wavy.svg" width="500"
+  <img src="wavy.svg" width="500"
        alt="I know what I am doing (sometimes)" />
 </p>
 
