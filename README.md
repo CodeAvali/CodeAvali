@@ -24,6 +24,9 @@
 [![GitHub](https://img.shields.io/badge/GitHub-080D12?style=for-the-badge&logo=github&logoColor=00FFFF)](https://github.com/CodeAvali)
 [![Email](https://img.shields.io/badge/Email-080D12?style=for-the-badge&logo=gmail&logoColor=00FFFF)](mailto:ryleyogrady@gmail.com)
 ![Coffee](https://img.shields.io/badge/Caffeine_Powered-6F4E37?style=for-the-badge&logo=buymeacoffee&logoColor=white)
+<a href="https://codeavali.neocities.org/">
+  <img src="./assets/neocities.png" height="28" alt="Neocities" />
+</a>
 
 -----
 
